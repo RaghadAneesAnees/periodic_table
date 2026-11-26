@@ -25,3 +25,5 @@ else
     done
   fi
 fi
+
+# Query the periodic_table database for element information.
