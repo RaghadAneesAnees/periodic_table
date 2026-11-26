@@ -27,3 +27,4 @@ else
 fi
 
 # Query the periodic_table database for element information.
+# Accept atomic number, symbol, or element name as input.
